@@ -528,7 +528,7 @@
             "open_issues": 9,
             "owner": "Sage-PhysicalAI",
             "repo": "PointLLM",
-            "stars": 1066,
+            "stars": 1065,
             "topics": [
               "3d",
               "chatbot",
@@ -969,7 +969,7 @@
             "open_issues": 18,
             "owner": "pengsongyou",
             "repo": "openscene",
-            "stars": 862,
+            "stars": 861,
             "topics": [
               "3d-scene-understanding",
               "clip",
@@ -1359,7 +1359,7 @@
             "open_issues": 20,
             "owner": "Sage-PhysicalAI",
             "repo": "EmbodiedScan",
-            "stars": 680,
+            "stars": 679,
             "topics": [
               "3d-vision",
               "computer-vision",
@@ -1430,7 +1430,7 @@
             "open_issues": 20,
             "owner": "Sage-PhysicalAI",
             "repo": "EmbodiedScan",
-            "stars": 680,
+            "stars": 679,
             "topics": [
               "3d-vision",
               "computer-vision",
@@ -1650,7 +1650,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T01:21:29.454Z",
+    "last_updated": "2026-12-01T08:57:50.189Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome-LLM-3D: a curated list of Multi-modal Large Language Model in 3D world  Resources",
