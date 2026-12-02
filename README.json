@@ -88,7 +88,7 @@
             "open_issues": 11,
             "owner": "Sage-PhysicalAI",
             "repo": "G2VLM",
-            "stars": 363,
+            "stars": 364,
             "topics": [
               "3d-llms",
               "3d-reconstruction",
@@ -583,7 +583,7 @@
             "open_issues": 31,
             "owner": "UMass-Embodied-AGI",
             "repo": "3D-LLM",
-            "stars": 1217,
+            "stars": 1218,
             "topics": []
           },
           "first_seen": "2026-08-29T02:12:45.918Z"
@@ -1263,7 +1263,7 @@
             "open_issues": 2,
             "owner": "OSU-NLP-Group",
             "repo": "LLM-Planner",
-            "stars": 226,
+            "stars": 227,
             "topics": []
           },
           "first_seen": "2026-08-29T02:12:45.918Z"
@@ -1650,7 +1650,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T08:57:50.189Z",
+    "last_updated": "2026-12-02T15:37:44.990Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome-LLM-3D: a curated list of Multi-modal Large Language Model in 3D world  Resources",
